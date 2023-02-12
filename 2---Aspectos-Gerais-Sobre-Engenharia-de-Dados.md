@@ -7,3 +7,4 @@ Kerberos  -> Serviço de autentificação em ambiente distribuído.
 Data At Rest -> São dados parados no HDFS. Esses dados são criptografados.
 Apache Ranger -> Monitorar e gerir segurança na plataforma no Hadoop.
 
+
