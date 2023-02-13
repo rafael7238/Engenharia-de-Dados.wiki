@@ -17,3 +17,12 @@ Serve para acelerar consultas em intervalos (Aws Athena)
 * Por Produto -> S3://<bucket>/vendas/234565/venda_00.csv
 
 O próprio Aws glue faz essa partição.
+
+**S3 Storage - Camadas**
+Muda a cada muda o preço.
+Amazon S3 Standard - Uso Geral
+          Acesso Infrequente (IA) 
+          One Zone -> Acesso Infrequente ( Em uma única zona do Sw)
+          Camada Inteligente (Amazon decide onde insere os dados para otimizar os preços)
+          Glacier -> Arquivos que quero arquivar. Que não usa muito.
+É possível criar automatização dos dados para ficar migrando de uma camada para outra.
