@@ -33,5 +33,8 @@ O próprio Aws glue faz essa partição.
 2. SSE-KMS -> Serviço de Gestão de Chaves do AWS para gerenciar as Chaves criptográficas.
 1. 1. 1. Segurança Adicional
 1. 1. 2. Trilha de auditoria para o uso da chave KMS
-3. SSE-C -> Quando o gerenciamento das chaves são feitas por mim (criptorgrafia no cliente)
+3. SSE-C -> Quando o gerenciamento das chaves são feitas por mim 
+4. Criptorgrafia no cliente
+
+**SSE-S3 e SSE-KMS são os usados mais**
 
