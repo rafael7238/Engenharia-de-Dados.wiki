@@ -26,3 +26,12 @@ O próprio Aws glue faz essa partição.
 *           Camada Inteligente (Amazon decide onde insere os dados para otimizar os preços)
 *           Glacier -> Arquivos que quero arquivar. Que não usa muito.
 * É possível criar automatização dos dados para ficar migrando de uma camada para outra.
+
+**Segurança**
+* 4 Métodos de criptografia nos objetos no S3
+1. SSE-S3 -> Service Security Encripton -> Servidor AWS que cuida das chaves e gerencia.
+2. SSE-KMS -> Serviço de Gestão de Chaves do AWS para gerenciar as Chaves criptográficas.
+1. 1. 1. Segurança Adicional
+1. 1. 2. Trilha de auditoria para o uso da chave KMS
+3. SSE-C -> Quando o gerenciamento das chaves são feitas por mim (criptorgrafia no cliente)
+
