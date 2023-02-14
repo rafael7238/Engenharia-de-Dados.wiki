@@ -38,3 +38,9 @@ O próprio Aws glue faz essa partição.
 
 **SSE-S3 e SSE-KMS são os usados mais**
 
+**Segurança S3**
+1. Baseada em Usuário (IAM)
+2. Baseada em Recursos
+2.1 Políticas de Buckets -> Regras abrangentes de buckets.
+2.2 ACL (Lista de Controle de Acesso a Objeto) -> Controle mais detalhado.
+2.3 Lista de Controle ao Bucket
