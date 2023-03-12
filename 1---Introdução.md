@@ -25,7 +25,7 @@ Dados produzidos de acordo com os 5 Vs:
   * Slave -> Armazena, Processa
 
 **Data WareHouse x Data Lake**
-* Data Lake -> Suporta todo tipo de informação. Geralmente é construído em um sistema de arquivos distribuído (HDFS/Hadoop).
+* Data Lake -> Suporta todo tipo de informação. Geralmente é construído em um sistema de arquivos distribuído (HDFS/Hadoop). Ex: Amazon RedShift, Google Query
 * Data WareHouse -> Armazenar dados para fins analíticos para tomada de decisão. Suporta dados estruturais no modelo dimensional.
 
 **Batch x Streaming x Interativo**
